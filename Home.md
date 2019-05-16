@@ -3,7 +3,7 @@
 One of the more frustrating things while at the gym coming across an unorganized dumbbell rack. Weights are all over the place in the wrong spots, and on top of that they're dirty. Our group's prototype set out to solve both of these problems with our smart dumbbell rack and cleaner.
 
 ## **Solution:**
-
+An LCD screen displays a message that lets users know the proper weight for this particular space on the rack. When the dumbbell is placed on the rack, four load sensors beneath the surface each take a measurement, calculate the average and display the weight on the LCD screen. Allowing for roughly a half-pound of error, if the system detects that this is the correct dumbbell it will initiate the cleaning process. A servo motor, attached to the nozzle of disinfectant spray via a piece of string, turns a specified number of degrees causing it to spray the dumbbell. A PC fan will simultaneously turn on for a ten second period to dry the dumbbell. 
 
 
 Check out the video [here](https://youtu.be/kyX_Tm61jR4)
