@@ -18,7 +18,7 @@ To get a better idea, check out the video [here](https://youtu.be/kyX_Tm61jR4)
 * Servo motor
 * 10k Potentiometer
 * 220 Ohm Resistor
-* NPN transistor
+* PNN2222 transistor
 * Jumpers wires
 * Breadboard
 * Disinfectant spray
