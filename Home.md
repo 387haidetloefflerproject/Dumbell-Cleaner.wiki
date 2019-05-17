@@ -36,7 +36,7 @@ If we were to work on this idea in the future there are several things we would 
 ## **Cost Analysis**
 uses our most recent hourly income.
 
-![](https://github.com/387haidetloefflerproject/Dumbell-Cleaner/blob/master/Cost_Analysis.JPG)
+![](https://github.com/387haidetloefflerproject/Dumbell-Cleaner/blob/master/Cost%20Analysis.JPG)
 
 ## **Problems we encountered**
 1. The scale was very difficult to get to work initially. We first had not realized the centers of the scales parts need to be suspended so that they can bend to get a reading, but even after fixing this, the scale did not work. In the end, it turned out that one of the wires in our circuit was broken, and once it was replaced the scale worked perfectly.
