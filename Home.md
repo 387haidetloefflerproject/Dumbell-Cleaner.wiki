@@ -28,6 +28,10 @@ To get a better idea, check out the video [here](https://youtu.be/kyX_Tm61jR4)
 
 
 ## **Future Work and Implementation**
+If we were to work on this idea in the future there are several things we would like to improve upon. 
+1. In order to get a more even coating of disinfectant on the dumbell we would add another sprayer of the other side.
+2. Since the fan did not work verywell a better idea would be to either use cleaner that does not need to be wiped off or build a rig where a rag is ran across the handle to wipe it off.   
+
 
 ## **Cost Analysis**
 
